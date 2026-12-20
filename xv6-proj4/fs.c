@@ -484,7 +484,7 @@ itrunc(struct inode *ip)
     bfree(ip->dev, ip->addrs[NDIRECT+1]);
     ip->addrs[NDIRECT+1] = 0;
   }
-  
+
   ip->size = 0;
   iupdate(ip);
 }
